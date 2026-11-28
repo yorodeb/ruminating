@@ -1,6 +1,6 @@
 # Algorithms for Game Development (R1UC546B)
 
-### Write a `Lua` program to calculate Simple-Interest.
+### Q: Write a `Lua` program to calculate Simple-Interest.
 ```
 print("Enter Principal Amount:")
 P = tonumber(io.read())
@@ -24,7 +24,7 @@ Enter Time (in years): 10
 Simple Interest = 120
 ```
 
-### Build a basic calculator that performs `addition`, `subtraction`, `multiplication`, and `division`.
+### Q: Build a basic calculator that performs `addition`, `subtraction`, `multiplication`, and `division`.
 ```
 function mathematica(x, y, operator)
 	if operator == "+" then
@@ -69,7 +69,7 @@ Continue? (0/1)
 ::> 0
 ```
 
-### Write a `Lua` program to calculate the `factorial` of a given number.
+### Q: Write a `Lua` program to calculate the `factorial` of a given number.
 ```
 function fibonacci(x)
     local firstTerm, secondTerm = 0, 1
@@ -97,7 +97,7 @@ Fibonacci Series -- till what term?
 Fibonacci Series: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34,
 ```
 
-### Develop a program that determines whether a given number is prime or not.
+### Q: Develop a program that determines whether a given number is prime or not.
 ```
 function factorial(x)
     if x == 1 then
@@ -119,7 +119,7 @@ Factorial -- Number?
 Factorial(10): 3628800
 ```
 
-### Write a Lua program to generate the Fibonacci sequence up to a specified number.
+### Q: Write a Lua program to generate the Fibonacci sequence up to a specified number.
 ```
 function checkPrime(x)
     if x <= 1 then
@@ -151,8 +151,7 @@ CheckForPrime -- Number?
 CheckForPrime(10): false
 ```
 
-### Develop a game where the computer generates a random number, and the user has
-to guess it and the user plays against the computer.
+### Q: Develop a game where the computer generates a random number, and the user has to guess it and the user plays against the computer.
 ```
 math.randomseed(os.time())
 secret = math.random(100)
