@@ -1,8 +1,8 @@
 # Local Minima - 0x00
 > Come for the code, stay because you're stuck.
 
-- [Problem Set] (#problem-set)
-- [Submission] (#submission)
+- [Problem Set](#problem-set)
+- [Submission](#submission)
 
 ## Problem Set
 
